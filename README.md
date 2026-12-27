@@ -1,4 +1,4 @@
-<p align="center">
+<p align="center"> 
   <img src="public/icon-512.png" width="112" alt="昼光" />
 </p>
 
